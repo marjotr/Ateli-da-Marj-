@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ateliê da Marjô| Dicas de Decoração</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cookie&family=Pompiere&family=Story+Script&display=swap" rel="stylesheet">
+    <!-- Conectando o arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho e Menu com Dropdown -->
+    <header class="cabecalho">
+        <div class="logo">Ateliê da Marjô</div>
+        
+        <nav class="menu">
+            <a href="#inicio">Início</a>
+            
+            <!-- Item com opções extras ao clicar -->
+            <div class="dropdown">
+                <button class="dropdown-btn" id="btnAmbientes">
+                    Ambientes ▾
+                </button>
+                <div class="dropdown-conteudo" id="listaAmbientes">
+                    <a href="#salas">Salas de Estar</a>
+                    <a href="#quartos">Quartos</a>
+                    <a href="#cozinhas">Cozinhas</a>
+                    <a href="#banheiros">Banheiros</a>
+                </div>
+            </div>
+
+            <a href="#iluminacao">Iluminação</a>
+        </nav>
+    </header>
+
+    <!-- Banner Principal -->
+    <section class="banner">
+        <h1>Transforme sua casa com ideias simples</h1>
+        <p>Inspirações práticas, econômicas e aconchegantes para cada ambiente.</p>
+    </section>
+
+    <!-- Conteúdo Principal (Grade de Dicas) -->
+    <main class="container">
+        <h2>Últimas Dicas</h2>
+        
+        <div class="grade-dicas">
+            
+            <!-- Card 1 -->
+            <article class="card">
+                <img src="https://unsplash.com" alt="Sala de estar minimalista">
+                <div class="card-conteudo">
+                    <span class="categoria">Salas</span>
+                    <h3>Como usar tons neutros sem deixar o ambiente frio</h3>
+                    <p>Misture texturas diferentes como linho, madeira clara e tricô para trazer aconchego imediato ao espaço.</p>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="card">
+                <img src="https://unsplash.com" alt="Iluminação aconchegante">
+                <div class="card-conteudo">
+                    <span class="categoria">Iluminação</span>
+                    <h3>O segredo da luz amarela no fim do dia</h3>
+                    <p>Troque a luz branca central por abajures e fitas de LED com temperatura quente para relaxar antes de dormir.</p>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="card">
+                <img src="https://unsplash.com" alt="Quarto organizado">
+                <div class="card-conteudo">
+                    <span class="categoria">Quartos</span>
+                    <h3>Plantas fáceis de cuidar para ter perto da cama</h3>
+                    <p>Espécies como a Jiboia e a Espada-de-São-Jorge purificam o ar e sobrevivem bem com pouca luz natural.</p>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <p>© 2026 Ateliê da Marjô</p>
+    </footer>
+    <!-- Script para abrir e fechar o menu ao clicar -->
+    <script>
+        const btnAmbientes = document.getElementById('btnAmbientes');
+        const listaAmbientes = document.getElementById('listaAmbientes');
+
+        // Abre ou fecha ao clicar no botão "Ambientes"
+        btnAmbientes.addEventListener('click', function(evento) {
+            evento.stopPropagation(); // Evita que o clique feche o menu imediatamente
+            listaAmbientes.classList.toggle('mostrar');
+        });
+
+        // Fecha o menu se clicar fora dele
+        window.addEventListener('click', function() {
+            if (listaAmbientes.classList.contains('mostrar')) {
+                listaAmbientes.classList.remove('mostrar');
+            }
+        });
+    </script>
+</body>
+</html>

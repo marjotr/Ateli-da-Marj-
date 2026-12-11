@@ -1,0 +1,171 @@
+/* 1. Reset apenas de espaçamento */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. POMPIERE como fonte base de todo o site (textos, parágrafos, rodapé) */
+body {
+    font-family: "Pompiere", sans-serif;
+    font-size: 1.25rem; /* Um pouco maior para dar conforto na leitura */
+    background-color: #faf8f5;
+    color: #333333;
+    line-height: 1.5;
+}
+
+/* 3. COOKIE para o Título Principal e o Menu */
+.banner h1 {
+    font-family: "Cookie", cursive;
+    font-size: 3.8rem;
+    font-weight: 400;
+    color: #4a4e4d;
+    margin-bottom: 10px;
+}
+
+.menu a, .dropdown-btn {
+    font-family: "Cookie", cursive;
+    font-size: 1.85rem;
+    font-weight: 400;
+}
+
+/* 4. STORY SCRIPT para o Logo e Subtítulos de Seção */
+.logo {
+    font-family: "Story Script", sans-serif;
+    font-size: 2.3rem;
+    font-weight: 400;
+    color: #6b705c;
+}
+
+.container h2 {
+    font-family: "Story Script", sans-serif;
+    font-size: 2.4rem;
+    font-weight: 400;
+    margin-bottom: 25px;
+    color: #6b705c;
+}
+
+/* Títulos dos cards usando Pompiere um pouco maior */
+.card-conteudo h3 {
+    font-family: "Pompiere", sans-serif;
+    font-size: 1.65rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #2b2d42;
+}
+
+
+/* Cabeçalho com Flexbox */
+.cabecalho {
+    background-color: #ffffff;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #6b705c; /* Verde oliva suave */
+}
+
+.menu a {
+    text-decoration: none;
+    color: #555555;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #cb997e; /* Tom terracota pastel ao passar o mouse */
+}
+
+/* Banner */
+.banner {
+    background-color: #ede0d4; /* Bege quente */
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.banner h1 {
+    font-size: 2.2rem;
+    color: #4a4e4d;
+    margin-bottom: 10px;
+}
+
+/* Área Principal */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.container h2 {
+    margin-bottom: 25px;
+    color: #6b705c;
+}
+
+/* Grade Responsiva com CSS Grid */
+.grade-dicas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* Estilo dos Cards */
+.card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Efeito leve de elevação */
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Corta a imagem sem distorcer */
+}
+
+.card-conteudo {
+    padding: 20px;
+}
+
+.categoria {
+    display: inline-block;
+    background-color: #ffe8d6;
+    color: #cb997e;
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.card-conteudo h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #2b2d42;
+}
+
+.card-conteudo p {
+    font-size: 0.95rem;
+    color: #666666;
+}
+
+/* Rodapé */
+.rodape {
+    text-align: center;
+    padding: 25px;
+    background-color: #ffffff;
+    color: #888888;
+    margin-top: 60px;
+    border-top: 1px solid #eeeeee;
+}
